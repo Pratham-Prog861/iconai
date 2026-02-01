@@ -1,0 +1,59 @@
+{
+  "name": "iconai",
+  "version": "1.0.0",
+  "description": "🚀 AI-powered icon generation CLI for React, Next.js, and React Native using Gemini",
+  "main": "index.js",
+  "bin": {
+    "iconai": "./bin/iconai.js"
+  },
+  "type": "module",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/iconai.js",
+    "dev": "nodemon ./bin/iconai.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "test:watch": "node --experimental-vm-modules node_modules/jest/bin/jest.js --watch",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "icon",
+    "generator",
+    "ai",
+    "gemini",
+    "imagen",
+    "cli",
+    "react",
+    "nextjs",
+    "react-native",
+    "expo",
+    "app-icon"
+  ],
+  "author": "Pratham Darji",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prathamdarji/iconai.git"
+  },
+  "bugs": {
+    "url": "https://github.com/prathamdarji/iconai/issues"
+  },
+  "homepage": "https://github.com/prathamdarji/iconai#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  },
+  "dependencies": {
+    "bytez.js": "^3.0.0",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "fs-extra": "^11.3.3",
+    "nodemon": "^3.1.11",
+    "ora": "^9.1.0",
+    "png-to-ico": "^3.0.1",
+    "sharp": "^0.34.5"
+  }
+}
